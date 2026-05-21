@@ -1,0 +1,24 @@
+
+# firstNum = int(input('첫 번째 정수 입력:'))
+# secondNum = int(input('두 번째 정수 입력:'))
+
+# sum = firstNum + secondNum
+# average = sum // 2
+
+# print(f'합: {sum}')
+# print(f'평균: {(average)}')
+
+
+
+# # quiz) var1, var2  변수에는 정수 10과 20이 각각 저장되어 있다.
+# # var1과 var2의 데이터를 서로 바꾸는 프로그램을 만들고 화면에 var1과 var2의 데이터를 출력하시오.
+
+# var1 = 10
+# var2 = 20
+
+# print(f'var1: {var1}, var2: {var2}')
+
+# temp = var1
+# var1 = var2
+# var2 = temp
+# print(f'var1: {var1}, var2: {var2}')

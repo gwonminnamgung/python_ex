@@ -1,0 +1,10 @@
+korScore = input('국어 점수:')
+engScore = input('영어 점수:')
+mathScore = input('수학 점수:')
+
+print(f'국어 점수:{korScore}')
+print(f'영어 점수:{engScore}')
+print(f'수학 점수:{mathScore}')
+
+total = int(korScore) + int(engScore) + int(mathScore) 
+print(f'총합:{total}')
